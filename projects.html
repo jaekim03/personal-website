@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jaeha Kim</title>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <style>
+      body {
+        font-family: "Source Serif 4", serif;
+        font-optical-sizing: auto;
+        background: #fafafa;
+        box-sizing: border-box;
+        max-width: 672px;
+        margin: 0 auto;
+        padding: 102px 22px 52px;
+      }
+      h1 {
+        text-align: center;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        column-gap: 28px;
+        border-bottom: 1px solid #dcdcdc;
+        margin-bottom: 40px;
+      }
+      nav a {
+        font-size: 14px;
+        padding: 12px 0;
+        color: #666;
+        text-decoration: none;
+      }
+      nav a:hover,
+      nav a.current,
+      nav a.name {
+        color: #1a1a1a;
+      }
+      nav a.name {
+        font-weight: 600;
+      }
+
+      a,
+      a:visited {
+        color: black;
+      }
+
+      p {
+        text-align:center;
+        color: black;
+      }
+
+
+      .project {
+        padding: 20px;
+        margin-bottom: 16px;
+        background: #fff;
+        border: 1px solid #dcdcdc;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      .project .thumb {
+        height: 200px;
+        margin: -20px -20px 16px;
+        background: #eee;
+      }
+      .project .thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .project h2 {
+        font-size: 18px;
+        font-weight: 600;
+        margin: 0 0 4px;
+      }
+      .project h2 a {
+        text-decoration: none;
+      }
+      .project h2 a:hover {
+        text-decoration: underline;
+      }
+      .project .meta {
+        font-size: 13px;
+        color: #666;
+        margin: 0 0 8px;
+      }
+      .project p {
+        text-align: left;
+        margin: 0 0 8px;
+      }
+      .project .links a {
+        font-size: 14px;
+        margin-right: 16px;
+      }
+    </style>
+    <nav>
+      <a href="website.html" class="name">Jaeha Kim</a>
+      <a href="projects.html" class="current">projects</a>
+      <a href="#">writing</a>
+      <a href="photos/jaeha_kim_resume.pdf" target="_blank">resume</a>
+    </nav>
+
+    <section class="project">
+      <div class="thumb"><img src="photos/proj1-banner.png" a></div>
+      <div>
+      <h2><a href="https://github.com/jaekim03/job-tracker" target="_blank">Job Application Tracker</a></h2>
+      <p class="meta">2026 · Python</p>
+      <p>A job application tracker that uses an LLM to classify application updates and GitHub Actions to keep everything up to date automatically.</p>
+      </div>
+    </section>
+    
+
+    <section class="project">
+      <div class="thumb"><img src="photos/proj2-banner.png" alt="IAM Risk Analyzer banner"></div>
+      <div>
+      <h2><a href="https://github.com/jaekim03/aws-hack" target="_blank">IAM Risk Analyzer</a></h2>
+      <p class="meta">2026 · Python, Neo4j</p>
+      <p>An AWS IAM analyzer that uses Neo4j to map permissions as a graph and an LLM to explain risky access paths in plain English. Won 1st place out of 300 participants at the AWS x Neo4j hackathon.</p>
+      </div>
+    </section>
+</body>
+</html>
+
